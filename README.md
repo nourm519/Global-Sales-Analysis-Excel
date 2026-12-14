@@ -28,3 +28,7 @@ Transform raw sales data into meaningful business insights through data analysis
 
 ## Author
 Nour Moussa
+
+## Dashboard Preview
+
+![Dashboard](dashboard.png)
